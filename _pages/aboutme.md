@@ -11,9 +11,8 @@ header:
   overlay_color: "#000"
 ---
 
-Born and raised in Milano, I hold a BSc and MSc degree in Environmental Sciences from the University of Milano-Bicocca, where I completed my studies in 2018 with a thesis on chemometrics applied to riverine freshwater water pollution events detection. 
+Born and raised in Milan, I hold a BSc and an MSc in Environmental Sciences from the University of Milano-Bicocca. I completed my studies in 2018 with a thesis on chemometrics applied to the detection of pollution events in river water, developed during a research internship at Radboud University (Nijmegen, NL).
 
-Still, I've always been fascinated by natural sciences, and growing up in a highly industrialised and densely populated area helped me to developed a kind of strong critical mindset about our society environmental externalities. 
-I think I've kept this critical but curious mindset, which ultimately led me to pursue a PhD in Science and Management of Climate Change in Venice, starting from September 2020, after almost 2 years of experience in an engineering and consultancy company firm based in Milan.
+I have always been fascinated by the natural sciences, and growing up in a highly industrialised and densely populated area helped me develop a critical mindset about the environmental externalities of our society. This critical but curious mindset led me, after almost two years at an engineering and environmental consultancy firm in Milan, to start a PhD in Science and Management of Climate Change in Venice in September 2020.
 
-In my free time, I like to spend time outdoor, hiking in the mountains and cooking. Home dinners with friends is also something I love. My current sport activities are focused on swimming, where I joined the Sant'Alvise Master team in Venice a few years ago.     
+In my free time I like to spend time outdoors, hiking in the mountains, and cooking; home dinners with friends are something I love. I swim with the Sant'Alvise Master team in Venice.

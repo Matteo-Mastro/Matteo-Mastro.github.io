@@ -9,56 +9,55 @@ redirect_from:
 
 {% include base_path %}
 
+Current position
+======
+* **CMCC Foundation** – Euro-Mediterranean Center on Climate Change
+* **The World Bank Group** – Short Term Consultant, GIS Market Access Specialist (since October 2023, remote)
+  * Network analysis of health facilities and infrastructure in developing countries
+  * Impact of climate hazards (floods) on physical accessibility to health services
+  * Tutorials and capacity-building documentation for data-science projects
+
 Education
 ======
-* Ph.D in Science and Management of Climate Change, April 2025
-* M.S. in Environmental Sciences, University of Milano-Bicocca, 2018
-* B.S. in Environmental Sciences, University of Milano-Bicocca, 2016
+* **PhD in Science and Management of Climate Change**, Ca' Foscari University of Venice (IT), 2020–2025
+  * Thesis: *Scientific essays on carbon cycle and land-atmosphere interactions with implications for the carbon budget*
+  * Supervisor: Prof. Davide Zanchettin
+* **Visiting PhD student**, Max Planck Institute for Meteorology (MPI-M), Hamburg (DE), January–July 2024
+  * Biophysical effects of a 21st-century afforestation scenario
+* **Visiting PhD student**, Laboratoire des Sciences du Climat et de l'Environnement (LSCE), Gif-sur-Yvette (FR), February–September 2022
+  * Greenhouse-gas conversion metrics (GWP*) in overshoot scenarios
+* **MSc in Environmental Sciences**, University of Milano-Bicocca (IT), 2016–2018, 110/110 cum laude
+  * Thesis: *Multivariate analysis of omics data for the development of an untargeted freshwater quality alarm* (Radboud University, NL)
+* **BSc in Environmental Sciences**, University of Milano-Bicocca (IT), 2013–2016
 
 Work experience
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
-
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
-
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* **Short Term Consultant – GIS Market Access Specialist**, The World Bank Group, October 2023–present
+* **Environmental consultant**, HPC Italy, Milan, December 2018–September 2020
+  * Analysis of atmosphere, water and climate data for technical reports
+  * Environmental Impact Assessment of offshore Oil & Gas projects
+  * Regulatory and spatial-planning analyses for onshore wind farms and linear infrastructure
+* **Data analysis research intern**, Radboud University, Nijmegen (NL), March–September 2018
+  * Freshwater quality alarm for unreported spills in the Rhine river, in partnership with Rijkswaterstaat
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
+{% assign pubs = site.publications | sort: "date" | reverse %}{% for category in site.publication_category %}{% assign cat_pubs = pubs | where: "category", category[0] %}{% if cat_pubs.size > 0 %}
+**{{ category[1].title }}**
+<ul>{% for post in cat_pubs %}
+  <li>{{ post.citation }}{% if post.paperurl %} <a href="{{ post.paperurl }}">[link]</a>{% endif %}</li>
+{% endfor %}</ul>
+{% endif %}{% endfor %}
+
 Teaching
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
+* Teaching assistant – practical lessons on climate data analysis in Python ([material](/portfolio/))
+  * "Atmospheric and Climate Physics" (BSc), Ca' Foscari University of Venice, A.Y. 2024/2025
+  * "Geophysics and Cultural Heritage" (MSc), Ca' Foscari University of Venice, A.Y. 2022/2023 and 2023/2024
+
+Skills
 ======
-* Currently signed in to 43 different slack teams
+* **Programming:** Python (numpy, xarray, pandas, scipy, scikit-learn, rasterio, MetPy), Bash, C++
+* **Climate and geospatial tools:** CDO, NCO, QGIS, ArcGIS, GRASS and SAGA GIS, MODFLOW
+* **Computing:** Linux, HPC clusters, Git, Conda
+* **Languages:** Italian (native), English (C1, IELTS Academic 7.5), French (B1)

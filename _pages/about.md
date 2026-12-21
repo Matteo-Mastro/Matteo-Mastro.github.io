@@ -5,43 +5,46 @@ author_profile: true
 redirect_from: 
   - /about/
   - /about.html
-# header:
-#   image: /images/lagocalvi.jpg
 ---
-![Header Image](/images/lagocalvi.jpg)
+![Lago Calvi](/images/lagocalvi.jpg)
 
-I am an Environmental Scientist by training, passionate and curios about a broad set of environmental and climate topics.
-Currently, I am a PhD candidate in Science and Management of Climate Change at Ca' Foscari University of Venice, under the supervision of Prof. Zanchettin, with a thesis titled "On terrestrial carbon cycle and land-atmosphere interactions modelling". \
-My actual research interests are related to the (large-scale) biogeochemical and biophysical relationship between terrestrial ecosystems and climate, with the aid of Earth System Models or Simple Climate Models.
+I am an environmental and climate scientist working on the interactions between terrestrial ecosystems and the climate system. I am currently based at the [CMCC Foundation](https://www.cmcc.it/) (Euro-Mediterranean Center on Climate Change).
 
-On another note, I am also a Short Term Consultant for The World Bank Group, investigating and modelling the sensitivity of health infrastructures physical accessibility to external shocks, such as floods and conflicts. The focus here is on vulnerable countries, with the goal of supporting the resilience of their infrastructure investments. 
-With this respect, I am particularly interested in the opportunity given by open-source Earth-Observation and geospatial data, and analytics to provide valuable resources to support the decision making process.
+I hold a PhD in Science and Management of Climate Change from Ca' Foscari University of Venice, supervised by Prof. Davide Zanchettin, with a thesis titled *"Scientific essays on carbon cycle and land-atmosphere interactions with implications for the carbon budget"*. During my PhD I was a visiting student at the Laboratoire des Sciences du Climat et de l'Environnement (LSCE, Paris) and at the Max Planck Institute for Meteorology (MPI-M, Hamburg).
 
-You can find my **full CV** [here](https://Matteo-Mastro.github.io/files/CV_Mastropierro_Europass_0125.pdf). <br/><br/>
+My research focuses on the large-scale biogeochemical and biophysical exchanges of carbon and energy between land ecosystems and the atmosphere, using Earth System Models and simple climate models. In parallel, I work as a Short Term Consultant for The World Bank Group on geospatial analysis of the physical accessibility of health infrastructure and its sensitivity to external shocks such as floods and conflicts.
 
-Academic projects
+**Quick links:** [Research](/research/) · [Publications](/publications/) · [Teaching & Code](/portfolio/) · [CV](/cv/)
+
+Research interests
 ======
 
-- **Testing GWP-star to quantify non-CO2 contributions in the carbon budget framework: the case under overshoot scenarios**
+- Terrestrial carbon cycle and land–climate feedbacks
+- Remaining carbon budget, TCRE and greenhouse-gas emission metrics (GWP*)
+- Tropical forests, with a focus on the Amazon carbon sink
+- Land-use change and afforestation: biophysical vs. biogeochemical effects
+- Earth Observation and open geospatial data for climate-risk and resilience analysis
 
-The consideration of overshoot scenarios, in which a climate temperature target is temporarily exceeded, is gaining importance due to stable GHG emissions. However, it is still debated what are the climatic consequences of these scenarios, as well as how to consider non-$CO_{2}$ emissions in this framework. Therefore, the aim of this study is to characterize the contribution of $CH_{4}$, a GHG with a short residence time in the atmosphere, by means of a newly developed metric of temperature equivalency conversion, denoted GWP* (Global Warming Potential-star). A simple climate model, coupled to an economic module, is used to assess different mitigation strategies, revealing inconsistencies in the temperature equivalency under long-term overshoot scenarios, therefore calling for attention in the deployment of GWP* in these contexts.
+Recent publications
+======
 
-- **Drivers and uncertainty of Amazon carbon sink long-term and interannual variability in CMIP6 models**
+{% assign recent = site.publications | where: "category", "manuscripts" | sort: "date" | reverse %}
+{% for post in recent limit: 3 %}
+- **[{{ post.title }}]({{ post.url | relative_url }})** <br/> {{ post.authors }} · *{{ post.venue }}* ({{ post.date | date: "%Y" }}) · [Paper]({{ post.paperurl }})
+{% endfor %}
 
-The future of the Amazon ecosystem seems uncertain due to external pressures, such as climate change and land-use change, posing at risk the long-term stability of its carbon sink, with strong repercussions on the Earth system. In this study, the state-of-the-art generation of Earth System Models, CMIP6, is used to investigate the faith of Amazon carbon sink considering long-term factors and its sensitivity to interannual climatic variability. Despite strong divergences emerge from the multi-model ensemble, models agree in depicting $CO_{2}$ fertilization as the prominent factor affecting the long-term Amazon carbon sink. ESMs also point to a major control of temperature at interannual time-scales, which mediate the impacts of ENSO and are expected to be exhacerbated by global warming. 
+See the full list on the [Publications](/publications/) page.
 
 Geospatial applications
 ======
 
+At The World Bank Group I work on network analysis of health facilities and infrastructure in developing countries, assessing how climate hazards (mainly floods) and conflicts affect physical access to health services. The goal is to support the resilience of infrastructure investments in vulnerable countries. I am particularly interested in how open-source Earth Observation and geospatial data and analytics can support decision making. I also design tutorials and capacity-building material on data-science workflows.
 
 Tools and expertise
 ======
-- My main tool is **Python**, where I am proficient in the main numerical, geospatial and visualization libraries (e.g., numpy; scipy; Scikit-learn; pandas; geopandas; rasterio). \
-I am also familiar with **Bash** scripting, and to a less extent with **R**. \
-I started using **git** for code sharing and version control 2 years ago, and I am now starting to gain proficiency with GitHub. \
-Good knowledge of **Q-gis** (and **ArcGIS**)
 
-- I have a strong inter- and multidisciplinary approach to environmental and socio-economic challenges, which I believe is my main asset. \
-During my PhD I delved deeper in the domain of land-climate interactions, particularly in the large-scale biogeochemical and biophysical properties regulating the exchange of carbon and energy between terrestrial ecosystems and the atmosphere. \
-I have mainly used Earth System Models (ESMs) simulations output to study the response of tropical ecosystems under climate change. \
-
+- **Programming:** Python (numpy, scipy, xarray, pandas, geopandas, rasterio, scikit-learn, MetPy), Bash scripting; basic C++ and R.
+- **Climate data:** CMIP6 / Earth System Model output, NetCDF processing with CDO and NCO, HPC clusters.
+- **GIS:** QGIS, ArcGIS, GRASS and SAGA GIS.
+- **Reproducibility:** Git/GitHub, Conda environments, Jupyter.
+- An inter- and multidisciplinary approach to environmental and socio-economic challenges, built across academia (Ca' Foscari, LSCE, MPI-M, CMCC), international organisations (World Bank) and environmental consultancy.

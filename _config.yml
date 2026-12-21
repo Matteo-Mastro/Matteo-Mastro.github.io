@@ -6,18 +6,18 @@
 # `jekyll serve -l -H localhost`. If you change this file, please restart the 
 # server process.
 
-remote_theme             : "mmistakes/minimal-mistakes@4.24.0"
-# site_theme               : "default"
+# remote_theme: not needed, the layouts, includes and styles are all in this repo
+site_theme               : "default"
 
 # Basic Site Settings
 locale                   : "en-US"
-title                    : "Personal website"
+title                    : "Matteo Mastropierro"
 title_separator          : "-"
 name                     : &name "Matteo Mastropierro"
-description              : &description "PhD Candidate, Geospatial Data Analyst"
+description              : &description "Climate scientist working on the terrestrial carbon cycle, land-climate interactions and geospatial data analysis"
 url                      : https://Matteo-Mastro.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "academicpages/academicpages.github.io"
+repository               : "Matteo-Mastro/Matteo-Mastro.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -27,9 +27,9 @@ author:
   avatar           : "profile.jpg"
   name             : "Matteo Mastropierro"
   pronouns         : # example: "she/her"  
-  bio              : "PhD candidate in Science and Management of Climate Change"
+  bio              : "Climate scientist | Carbon cycle, land-climate interactions & geospatial analytics"
   location         : "Milan, Italy"
-  employer         : "Ca' Foscari University - The World Bank Group"
+  employer         : "CMCC Foundation"
   uri              : # URL
   email            : "mastropierromatteo@gmail.com" 
 
@@ -84,7 +84,9 @@ publication_category:
   manuscripts:
     title: 'Journal Articles'    
   conferences:
-    title: 'Conference Papers'
+    title: 'Conference Contributions'
+  preprints:
+    title: 'Preprints and Work in Progress'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -186,6 +188,16 @@ exclude:
   - README
   - tmp
   - vendor
+  - CONTRIBUTING.md
+  - README.md
+  - docker-compose.yaml
+  - _config_docker.yml
+  - markdown_generator
+  - talkmap
+  - talkmap.py
+  - talkmap.ipynb
+  - talkmap_out.ipynb
+  - assets/portfolio/*.ipynb
 keep_files:
   - .git
   - .svn
@@ -268,7 +280,6 @@ defaults:
       layout: single
       author_profile: true
       share: true
-      comments: true
   # _portfolio
   - scope:
       path: ""
@@ -309,7 +320,6 @@ plugins:
   - jekyll-sitemap
   - jekyll-redirect-from
   - jemoji
-  - jekyll-remote-theme
   - jekyll-seo-tag
   - jekyll-include-cache
 
