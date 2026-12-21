@@ -11,16 +11,13 @@ redirect_from:
 
 Current position
 ======
-* **CMCC Foundation** – Euro-Mediterranean Center on Climate Change
-* **The World Bank Group** – Short Term Consultant, GIS Market Access Specialist (since October 2023, remote)
-  * Network analysis of health facilities and infrastructure in developing countries
-  * Impact of climate hazards (floods) on physical accessibility to health services
-  * Tutorials and capacity-building documentation for data-science projects
+* **Postdoctoral Researcher in Land Modelling**, CMCC Foundation – Euro-Mediterranean Center on Climate Change, Earth System Modelling and Data Assimilation (ESYDA) division ([profile](https://www.cmcc.it/people/mastropierro-matteo))
+  * Projects: RESCUE, CONCERTO, CMUG
 
 Education
 ======
-* **PhD in Science and Management of Climate Change**, Ca' Foscari University of Venice (IT), 2020–2025
-  * Thesis: *Scientific essays on carbon cycle and land-atmosphere interactions with implications for the carbon budget*
+* **PhD in Science and Management of Climate Change**, Ca' Foscari University of Venice (IT), 2020–2025 (defended 24 April 2025)
+  * Thesis: [*Three essays on carbon cycle and land-atmosphere interactions*](https://hdl.handle.net/10278/5107733)
   * Supervisor: Prof. Davide Zanchettin
 * **Visiting PhD student**, Max Planck Institute for Meteorology (MPI-M), Hamburg (DE), January–July 2024
   * Biophysical effects of a 21st-century afforestation scenario
@@ -32,7 +29,10 @@ Education
 
 Work experience
 ======
-* **Short Term Consultant – GIS Market Access Specialist**, The World Bank Group, October 2023–present
+* **Short Term Consultant – GIS Market Access Specialist**, The World Bank Group, 2023–2025
+  * Network analysis of health facilities and infrastructure in developing countries
+  * Impact of climate hazards (floods) on physical accessibility to health services
+  * Tutorials and capacity-building documentation for data-science projects
 * **Environmental consultant**, HPC Italy, Milan, December 2018–September 2020
   * Analysis of atmosphere, water and climate data for technical reports
   * Environmental Impact Assessment of offshore Oil & Gas projects

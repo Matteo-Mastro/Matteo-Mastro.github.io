@@ -8,11 +8,11 @@ redirect_from:
 ---
 ![Lago Calvi](/images/lagocalvi.jpg)
 
-I am an environmental and climate scientist working on the interactions between terrestrial ecosystems and the climate system. I am currently based at the [CMCC Foundation](https://www.cmcc.it/) (Euro-Mediterranean Center on Climate Change).
+I am an environmental and climate scientist working on the interactions between terrestrial ecosystems and the climate system. I am currently a [Postdoctoral Researcher in Land Modelling](https://www.cmcc.it/people/mastropierro-matteo) at the CMCC Foundation (Euro-Mediterranean Center on Climate Change), in the Earth System Modelling and Data Assimilation (ESYDA) division, where I work on the RESCUE, CONCERTO and CMUG projects.
 
-I hold a PhD in Science and Management of Climate Change from Ca' Foscari University of Venice, supervised by Prof. Davide Zanchettin, with a thesis titled *"Scientific essays on carbon cycle and land-atmosphere interactions with implications for the carbon budget"*. During my PhD I was a visiting student at the Laboratoire des Sciences du Climat et de l'Environnement (LSCE, Paris) and at the Max Planck Institute for Meteorology (MPI-M, Hamburg).
+I hold a PhD in Science and Management of Climate Change from Ca' Foscari University of Venice, supervised by Prof. Davide Zanchettin, with the thesis [*"Three essays on carbon cycle and land-atmosphere interactions"*](https://hdl.handle.net/10278/5107733) (defended in April 2025). During my PhD I was a visiting student at the Laboratoire des Sciences du Climat et de l'Environnement (LSCE, Paris) and at the Max Planck Institute for Meteorology (MPI-M, Hamburg).
 
-My research focuses on the large-scale biogeochemical and biophysical exchanges of carbon and energy between land ecosystems and the atmosphere, using Earth System Models and simple climate models. In parallel, I work as a Short Term Consultant for The World Bank Group on geospatial analysis of the physical accessibility of health infrastructure and its sensitivity to external shocks such as floods and conflicts.
+My research focuses on the large-scale biogeochemical and biophysical exchanges of carbon and energy between land ecosystems and the atmosphere, using Earth System Models, simple climate models and statistical analysis. Before and during my PhD I also worked in environmental consultancy and as a geospatial data consultant for The World Bank Group.
 
 **Quick links:** [Research](/research/) · [Publications](/publications/) · [Teaching & Code](/portfolio/) · [CV](/cv/)
 
@@ -38,7 +38,7 @@ See the full list on the [Publications](/publications/) page.
 Geospatial applications
 ======
 
-At The World Bank Group I work on network analysis of health facilities and infrastructure in developing countries, assessing how climate hazards (mainly floods) and conflicts affect physical access to health services. The goal is to support the resilience of infrastructure investments in vulnerable countries. I am particularly interested in how open-source Earth Observation and geospatial data and analytics can support decision making. I also design tutorials and capacity-building material on data-science workflows.
+As a Short Term Consultant for The World Bank Group (2023–2025) I worked on network analysis of health facilities and infrastructure in developing countries, assessing how climate hazards (mainly floods) and conflicts affect physical access to health services. The goal was to support the resilience of infrastructure investments in vulnerable countries. I am particularly interested in how open-source Earth Observation and geospatial data and analytics can support decision making. I also designed tutorials and capacity-building material on data-science workflows.
 
 Tools and expertise
 ======

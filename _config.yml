@@ -14,7 +14,7 @@ locale                   : "en-US"
 title                    : "Matteo Mastropierro"
 title_separator          : "-"
 name                     : &name "Matteo Mastropierro"
-description              : &description "Climate scientist working on the terrestrial carbon cycle, land-climate interactions and geospatial data analysis"
+description              : &description "Postdoctoral researcher in Land Modelling at CMCC, working on the terrestrial carbon cycle and land-climate interactions"
 url                      : https://Matteo-Mastro.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Matteo-Mastro/Matteo-Mastro.github.io"
@@ -27,7 +27,7 @@ author:
   avatar           : "profile.jpg"
   name             : "Matteo Mastropierro"
   pronouns         : # example: "she/her"  
-  bio              : "Climate scientist | Carbon cycle, land-climate interactions & geospatial analytics"
+  bio              : "Postdoctoral researcher in Land Modelling | Terrestrial carbon cycle & land-climate interactions"
   location         : "Milan, Italy"
   employer         : "CMCC Foundation"
   uri              : # URL
@@ -40,7 +40,7 @@ author:
   orcid            : "https://orcid.org/0009-0001-2331-4323"
   semantic         : # URL
   pubmed           : #"https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : # URL
+  researchgate     : "https://www.researchgate.net/scientific-contributions/Matteo-Mastropierro-2258835814"
   scopus           : # URL
 
   # Repositories and software development

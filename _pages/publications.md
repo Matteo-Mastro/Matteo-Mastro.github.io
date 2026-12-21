@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-You can also find my articles on [Google Scholar]({{ site.author.googlescholar }}) and [ORCID]({{ site.author.orcid }}).
+You can also find my articles on [Google Scholar]({{ site.author.googlescholar }}), [ResearchGate]({{ site.author.researchgate }}) and [ORCID]({{ site.author.orcid }}).
 
 {% for category in site.publication_category %}
   {% assign title_shown = false %}
