@@ -14,7 +14,7 @@ I hold a PhD in Science and Management of Climate Change from Ca' Foscari Univer
 
 My research focuses on the large-scale biogeochemical and biophysical exchanges of carbon and energy between land ecosystems and the atmosphere, using Earth System Models, simple climate models and statistical analysis. Before and during my PhD I also worked in environmental consultancy and as a geospatial data consultant for The World Bank Group.
 
-**Quick links:** [Research](/research/) · [Publications](/publications/) · [Teaching & Code](/portfolio/) · [CV](/cv/)
+**Quick links:** [Research](/research/) · [Publications](/publications/) · [Projects & Teaching](/portfolio/) · [CV](/cv/)
 
 Research interests
 ======
@@ -38,7 +38,7 @@ See the full list on the [Publications](/publications/) page.
 Geospatial applications
 ======
 
-As a Short Term Consultant for The World Bank Group (2023–2025) I worked on network analysis of health facilities and infrastructure in developing countries, assessing how climate hazards (mainly floods) and conflicts affect physical access to health services. The goal was to support the resilience of infrastructure investments in vulnerable countries. I am particularly interested in how open-source Earth Observation and geospatial data and analytics can support decision making. I also designed tutorials and capacity-building material on data-science workflows.
+As a Short Term Consultant for The World Bank Group (2023–2025) I worked on network analysis of health facilities and infrastructure in developing countries, assessing how climate hazards (mainly floods) and conflicts affect physical access to health services. The goal was to support the resilience of infrastructure investments in vulnerable countries. I am particularly interested in how open-source Earth Observation and geospatial data and analytics can support decision making. I also designed tutorials and capacity-building material on data-science workflows, and developed the [Health Access Metrics](https://worldbank.github.io/Health-Access-Metrics/README.html) documentation and toolkit.
 
 Tools and expertise
 ======

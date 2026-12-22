@@ -30,6 +30,7 @@ Education
 Work experience
 ======
 * **Short Term Consultant – GIS Market Access Specialist**, The World Bank Group, 2023–2025
+  * Developed the [Health Access Metrics](https://worldbank.github.io/Health-Access-Metrics/README.html) documentation and toolkit
   * Network analysis of health facilities and infrastructure in developing countries
   * Impact of climate hazards (floods) on physical accessibility to health services
   * Tutorials and capacity-building documentation for data-science projects
