@@ -8,6 +8,8 @@ author_profile: true
 During my PhD I worked on three topics related to the uncertainties in the estimation of the remaining carbon budget. I am particularly interested in the large-scale behaviour of terrestrial ecosystems and their evolution under changing climatic conditions. Understanding some of the big unknowns in this area will help to refine our ability to predict terrestrial carbon outgassing, ecosystem state shifts and diebacks caused by prolonged stress conditions.
 
 ![Uncertainty factors affecting the TCRE]({{ '/images/tcre.png' | relative_url }})
+{: style="display:block; margin:0 auto;"}
+
 *Uncertainty factors affecting the Transient Climate Response to cumulative CO<sub>2</sub> Emissions (TCRE). From Matthews et al. (2020).*
 
 Non-CO<sub>2</sub> emissions and the carbon budget in overshoot scenarios
