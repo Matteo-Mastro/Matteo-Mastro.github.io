@@ -30,5 +30,3 @@ Trade-offs of large-scale afforestation in a high-CO<sub>2</sub> climate
 ------
 
 During my visiting stay at the Max Planck Institute for Meteorology (Hamburg) I studied the biophysical effects of a 21st-century afforestation scenario, investigating the trade-offs between the carbon uptake and the biophysical (energy balance) effects of afforestation. *Manuscript in preparation.*
-
-See all my work on the [Publications](/publications/) page.

@@ -30,7 +30,7 @@ Education
 Work experience
 ======
 * **Short Term Consultant – GIS Market Access Specialist**, The World Bank Group, 2023–2025
-  * Developed the [Health Access Metrics](https://worldbank.github.io/Health-Access-Metrics/README.html) documentation and toolkit
+  * Developed the Health Access Metrics documentation and toolkit
   * Network analysis of health facilities and infrastructure in developing countries
   * Impact of climate hazards (floods) on physical accessibility to health services
   * Tutorials and capacity-building documentation for data-science projects
@@ -46,13 +46,13 @@ Publications
 {% assign pubs = site.publications | sort: "date" | reverse %}{% for category in site.publication_category %}{% assign cat_pubs = pubs | where: "category", category[0] %}{% if cat_pubs.size > 0 %}
 **{{ category[1].title }}**
 <ul>{% for post in cat_pubs %}
-  <li>{{ post.citation }}{% if post.paperurl %} <a href="{{ post.paperurl }}">[link]</a>{% endif %}</li>
+  <li>{{ post.citation }}{% if post.paperurl %}{% unless post.citation contains "doi.org" %} <a href="{{ post.paperurl }}">[link]</a>{% endunless %}{% endif %}</li>
 {% endfor %}</ul>
 {% endif %}{% endfor %}
 
 Teaching
 ======
-* Teaching assistant – practical lessons on climate data analysis in Python ([material](/portfolio/))
+* Teaching assistant – practical lessons on climate data analysis in Python
   * "Atmospheric and Climate Physics" (BSc), Ca' Foscari University of Venice, A.Y. 2024/2025
   * "Geophysics and Cultural Heritage" (MSc), Ca' Foscari University of Venice, A.Y. 2022/2023 and 2023/2024
 

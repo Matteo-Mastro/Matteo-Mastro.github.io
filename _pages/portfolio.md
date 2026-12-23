@@ -5,12 +5,12 @@ permalink: /portfolio/
 author_profile: true
 ---
 
-I am a strong supporter of open research, which I believe is one of the key requirements for fair and reproducible academic research. Below you can find projects, material and code I have developed for research, teaching and data analysis. More code is available on my [GitHub](https://github.com/{{ site.author.github }}).
+I am a strong supporter of open research, which I believe is one of the key requirements for fair and reproducible academic research. Below you can find projects, material and code I have developed for research, teaching and data analysis.
 
 Health Access Metrics (The World Bank)
 ------
 
-[**Physical Accessibility to Health Measurement**](https://worldbank.github.io/Health-Access-Metrics/README.html) is an open documentation and toolkit, developed within the World Bank GOST and Data Lab, to measure physical accessibility to health care across the globe and its disruption during emergencies, especially floods. I developed it as a Short Term Consultant at The World Bank Group. It includes:
+**Physical Accessibility to Health Measurement** is an open documentation and toolkit, developed within the World Bank GOST and Data Lab, to measure physical accessibility to health care across the globe and its disruption during emergencies, especially floods. I developed it as a Short Term Consultant at The World Bank Group. It includes:
 
 - a Python physical accessibility measurement toolkit (PAM-Toolkit) built on GOSTnets;
 - tutorials on data standardization, preprocessing, travel-time and market-access analysis;
