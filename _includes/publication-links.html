@@ -1,0 +1,9 @@
+{% assign pub = include.pub %}
+<p class="pub__links">
+  {% if pub.paperurl %}<a class="btn btn--primary btn--small" href="{{ pub.paperurl }}">{% if pub.category == 'conferences' %}<i class="fas fa-file-alt" aria-hidden="true"></i> Abstract{% else %}<i class="fas fa-external-link-alt" aria-hidden="true"></i> Paper{% endif %}</a>{% endif %}
+  {% if pub.pdfurl %}<a class="btn btn--info btn--small" href="{% if pub.pdfurl contains '://' %}{{ pub.pdfurl }}{% else %}{{ pub.pdfurl | relative_url }}{% endif %}"><i class="fas fa-file-pdf" aria-hidden="true"></i> PDF</a>{% endif %}
+  {% if pub.preprinturl %}<a class="btn btn--info btn--small" href="{{ pub.preprinturl }}"><i class="fas fa-file-alt" aria-hidden="true"></i> Preprint</a>{% endif %}
+  {% if pub.codeurl %}<a class="btn btn--info btn--small" href="{{ pub.codeurl }}"><i class="fab fa-github" aria-hidden="true"></i> Code</a>{% endif %}
+  {% if pub.dataurl %}<a class="btn btn--info btn--small" href="{{ pub.dataurl }}"><i class="fas fa-database" aria-hidden="true"></i> Data</a>{% endif %}
+  {% if pub.slidesurl %}<a class="btn btn--info btn--small" href="{{ pub.slidesurl }}"><i class="fas fa-chalkboard" aria-hidden="true"></i> Slides</a>{% endif %}
+</p>
